@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 构建产物与第三方原始数据（生成后的 src/data/*.json 已入库）
+dist/
+.data-src/
+*.log
+.DS_Store

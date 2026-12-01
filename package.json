@@ -1,0 +1,22 @@
+{
+  "name": "planetarium-starmap",
+  "private": true,
+  "version": "1.0.0",
+  "description": "天文馆 Vue 互动星图：城市+日期时刻 -> 地方恒星时 -> 高度/方位，Canvas 绘制可连续转动的星空",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "node scripts/build-data.mjs",
+    "verify": "node scripts/verify-astro.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "astronomy-engine": "^2.1.19",
+    "vite": "^6.3.5"
+  }
+}
